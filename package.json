@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@guildofweavers/galois": "^0.4.22",
-    "@openzeppelin/contracts": "^4.9.3",
+    "@openzeppelin/contracts": "^4.9.6",
     "@openzeppelin/merkle-tree": "^1.0.5",
     "ffjavascript": "^0.2.60"
   }
